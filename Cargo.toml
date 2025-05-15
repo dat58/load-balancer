@@ -1,0 +1,18 @@
+[package]
+name = "load-balancer"
+version = "0.1.0"
+edition = "2021"
+authors = ["Vo Tien Dat <datvt6@vng.com.vn"]
+rust-version = "1.82.0"
+
+[dependencies]
+async-trait = "0.1.88"
+dotenvy = "0.15.7"
+log = { version = "0.4.27", default-features = false }
+pingora = { version = "0.5.0", default-features = false, features = ["lb"] }
+tracing-subscriber = "0.3.19"
+
+[profile.release]
+lto = true
+panic = "abort"
+codegen-units = 1
