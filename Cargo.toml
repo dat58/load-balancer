@@ -12,6 +12,9 @@ log = { version = "0.4.27", default-features = false }
 pingora = { version = "0.5.0", default-features = false, features = ["lb"] }
 tracing-subscriber = "0.3.19"
 
+[target.'cfg(not(target_env = "msvc"))'.dependencies]
+tikv-jemallocator = { version = "0.6", features = ["unprefixed_malloc_on_supported_platforms", "background_threads"] }
+
 [profile.release]
 lto = true
 panic = "abort"
