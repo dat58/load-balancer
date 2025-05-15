@@ -1,0 +1,13 @@
+target/
+.idea/
+tests/
+benches/
+Dockerfile
+Dockerfile.*
+.gitignore
+.dockerignore
+.env
+*.iml
+*.md
+log/
+*.py
